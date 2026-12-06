@@ -1,43 +1,45 @@
-﻿N° Muestra;Mes de producción;Turno;Acabado;Tipo de corrosión;Extensión (caras afectadas);Zona afectada;Corrosión interior;Patrón o marcas;Dictamen CQ;Elementos fuera de parámetro;Origen de extrusión;Prensa (línea);Prensa (grupo);Aleación;Origen del material;Proveedor (empresa);Lugar de almacenamiento;Rango % rechazo;Rango tiempo de almacenamiento
-1;Agosto;Turno 2;Natural;Atmosférica;Todas las caras;Todas las caras;Sí;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-2;Prensa 7;6063;Importado;VEDANTA;A1;Hasta 25%;31–45 días
-2;Agosto;Turno 1;Natural;Cartón;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Servicio;No aplica;No aplica;6005;Nacional;Sin dato;Sin dato;Sin dato;Sin dato
-3;Agosto;Turno 2;Bronze;Cartón;Dos caras;Frontal + lateral(es);No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Importado;SCM;A1;Más de 75%;0–7 días
-4;Agosto;Turno 2;Negro;Atmosférica;Dos caras;Frontal + posterior;No reportado;No reportado;Fuera de parámetros;Cu, Zn;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;SCM;A1;Más de 75%;0–7 días
-5;Agosto;Turno 2;Natural;Cartón;No especificado;No especificada;No reportado;Sí;Dentro de parámetros;Ninguno;Prensa propia;Prensa 9-2;Prensa 9;6063;Nacional;HYDRO;A3;Más de 75%;8–30 días
-6;Agosto;Turno 2;Natural;Atmosférica;Una cara;No especificada;No reportado;Sí;Fuera de parámetros;Cu, Mn, Zn;Prensa propia;Prensa 7-1;Prensa 7;6063;Importado;HYDRO;A1;Hasta 25%;8–30 días
-7;Agosto;Turno 1;Bronze;Atmosférica;Una cara;Frontal;No reportado;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;HYDRO;A1;50–75%;0–7 días
-8;Agosto;Turno 2;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Pulled;No aplica;No aplica;6063;Importado;SERVICE;Sin dato;Hasta 25%;Sin dato
-9;Agosto;Turno 2;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 4;Prensa 4;6063;Nacional;No especificado;A1;Más de 75%;8–30 días
-10;Agosto;Turno 2;Natural;Atmosférica;Una cara;Lateral;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Nacional;No especificado;A1;25–50%;8–30 días
-11;Agosto;Turno 2;Bronze;Cartón;Todas las caras;Todas las caras;Sí;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;SCM;A1;Sin dato;0–7 días
-12;Agosto;Turno 2;Natural;Atmosférica;Dos caras;Frontal + lateral(es);No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 9-2;Prensa 9;6063;Nacional;No especificado;A3;Más de 75%;0–7 días
-13;Agosto;Turno 1;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Nacional;SCM;A1;25–50%;31–45 días
-14;Agosto;Turno 1;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;No especificado;A1;25–50%;31–45 días
-15;Agosto;Turno 1;Natural;Atmosférica;Todas las caras;Todas las caras;No reportado;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;HYDRO;A1;25–50%;8–30 días
-16;Agosto;Turno 2;Natural;Atmosférica;Tres caras o más;Frontal + lateral(es);No reportado;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 9-2;Prensa 9;6063;Importado;HYDRO;A3;25–50%;31–45 días
-17;Agosto;Turno 2;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;No especificado;A1;Más de 75%;31–45 días
-18;Agosto;Turno 1;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;SCM;A1;25–50%;Sin dato
-19;Agosto;Turno 2;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;HYDRO;A1;25–50%;Más de 45 días
-20;Agosto;Turno 2;Natural;Atmosférica;Todas las caras;Todas las caras;No reportado;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 7-2;Prensa 7;6063;Importado;HYDRO;A1;Hasta 25%;0–7 días
-21;Agosto;Turno 2;Natural;Cartón;Dos caras;Frontal + posterior;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Importado;No especificado;A1;Hasta 25%;Más de 45 días
-22;Agosto;Turno 2;Natural;Cartón;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Importado;HYDRO;A1;Más de 75%;31–45 días
-23;Agosto;Turno 1;Natural;Atmosférica y cartón;Todas las caras;Todas las caras;No reportado;No reportado;Solo pintura;No reportado;Prensa propia;Prensa 7-2;Prensa 7;6063;Nacional;HYDRO;A1;Hasta 25%;8–30 días
-24;Agosto;Turno 2;Natural;Manipulación (huellas);Una cara;Frontal;No reportado;Sí;Dentro de parámetros;Ninguno;Prensa propia;Prensa 5;Prensa 5;6063;Importado;No especificado;A1;25–50%;0–7 días
-25;Agosto;Turno 2;Natural;Atmosférica y cartón;Dos caras;Frontal + lateral(es);No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 9-2;Prensa 9;6063;Nacional;HYDRO;A3;25–50%;31–45 días
-26;Agosto;Turno 2;Natural;Atmosférica;Tres caras o más;Frontal + lateral(es);No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 9-1;Prensa 9;6063;Nacional;HYDRO;A1;50–75%;Más de 45 días
-27;Agosto;Turno 2;Natural;Atmosférica;Todas las caras;Todas las caras;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Importado;HYDRO;A1;25–50%;Más de 45 días
-28;Septiembre;Turno 1;Natural;Atmosférica;Todas las caras;Todas las caras;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Nacional;No especificado;A1;50–75%;Más de 45 días
-29;Septiembre;Turno 2;Natural;Atmosférica y cartón;Una cara;Frontal;No reportado;No reportado;Solo pintura;Cu;Prensa propia;Prensa 7-11;Prensa 7;6063;Importado;SCM;A4;Hasta 25%;0–7 días
-30;Septiembre;Turno 1;Natural;Atmosférica y cartón;Dos caras;Frontal + lateral(es);No reportado;No reportado;Sin dato;Sin dato;Prensa propia;Prensa 9-1;Prensa 9;6063;Sin dato;HYDRO;A1;25–50%;31–45 días
-31;Septiembre;Turno 1;Natural;Manipulación (huellas);No especificado;No especificada;No reportado;Sí;Solo pintura;Cu;Prensa propia;Prensa 7-2;Prensa 7;6063;Importado;SCM;A1;Más de 75%;Más de 45 días
-32;Septiembre;Turno 2;Natural;Cartón;Una cara;Posterior;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 5;Prensa 5;6063;Nacional;No especificado;A1;25–50%;Más de 45 días
-33;Septiembre;Turno 1;Natural;No especificado;Todas las caras;Todas las caras;Sí;No reportado;Sin dato;Sin dato;Prensa propia;Prensa 7-2;Prensa 7;6063;Sin dato;HYDRO;A1;50–75%;31–45 días
-34;Septiembre;Turno 1;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Solo pintura;Cu;Prensa propia;Prensa 7-2;Prensa 7;6063;Importado;SCM;A1;25–50%;0–7 días
-35;Septiembre;Turno 1;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Solo pintura;Cu;Prensa propia;Prensa 7-3;Prensa 7;6063;Importado;No especificado;A1;25–50%;0–7 días
-36;Septiembre;Turno 1;Natural;Atmosférica;Una cara;Frontal;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 5;Prensa 5;6063;Nacional;No especificado;A1;Hasta 25%;31–45 días
-37;Septiembre;Turno 1;Natural;Atípica;No especificado;No especificada;No reportado;No reportado;Dentro de parámetros;Ninguno;Prensa propia;Prensa 7-1;Prensa 7;6063;Nacional;SCM;A1;50–75%;Más de 45 días
-38;Septiembre;Turno 1;Natural;Atmosférica;Una cara;No especificada;No reportado;No reportado;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato
-39;Septiembre;Turno 1;Natural;Atmosférica;Una cara;No especificada;No reportado;No reportado;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato
-40;Septiembre;Turno 2;Natural;No especificado;Dos caras;Frontal + posterior;No reportado;No reportado;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato
-41;Septiembre;Turno 1;Natural;Atmosférica;Todas las caras;Todas las caras;No reportado;No reportado;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato
-42;Octubre;Turno 1;Natural;Atípica;No especificado;No especificada;No reportado;Sí;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato;Sin dato
+﻿Turno;Referencia;Geometría;Acabado;Elementos fuera de parámetro;Prensa;Extruidas;"Rechazadas por 
+corrosion";Porcentaje de rechazo;Porcentaje Rechazo;Tipo;;;;
+T2;C2928-000ABC;C-2;Natural;Ninguno;Prensa 7-2;112;25;22,32;0%-25%;Importado;;;;
+T2;ESSGD202T016;ESS;Color;Ninguno;Prensa 7-1;7;7;100,00;75%-100%;Importado;;;;
+T2;ESLG250-030;ESL;Color;Cu, Zn;Prensa 7-3;9;8;88,89;75%-100%;Importado;;;;
+T2;T-006;EST;Natural;Ninguno;Prensa 9-2;17;17;100,00;75%-100%;Nacional;;;;
+T2;C265-2 XXX;C-2;Natural;Cu, Mn, Zn;Prensa 7-1;35;5;14,29;0%-25%;Importado;;;;
+T1;ES-SGD2020T-006;ESS;Color;NR;Prensa 7-3;10;7;70,00;50%-75%;Importado;;;;
+T2;ES-T 101M;EST;Natural;Ninguno;Pulled;81;5;6,17;0%-25%;Importado;;;;
+T2;C2927;C-2;Natural;Ninguno;Prensa 4;14;12;85,71;75%-100%;Nacional;;;;
+T2;MGR3008;MGR;Natural;Ninguno;Prensa 7-1;165;66;40,00;25%-50%;Nacional;;;;
+T2;ES-8012;ESS;Natural;Ninguno;Prensa 9-2;15;12;80,00;75%-100%;Nacional;;;;
+T1;C2908;C-2;Natural;Ninguno;Prensa 7-1;112;55;49,11;25%-50%;Nacional;;;;
+T1;C2911;C-2;Natural;NR;Prensa 7-3;36;13;36,11;25%-50%;Importado;;;;
+T1;CA6845-001AB;C-2;Natural;NR;Prensa 7-3;45;13;28,89;25%-50%;Importado;;;;
+T2;C82876-001;C-2;Natural;NR;Prensa 9-2;104;40;38,46;25%-50%;Importado;;;;
+T2;C2911;C-2;Natural;NR;Prensa 7-3;99;83;83,84;75%-100%;Importado;;;;
+T1;CTW9062;CTW;Natural;Ninguno;Prensa 7-3;198;91;45,96;25%-50%;Importado;;;;
+T2;CTW90801;CTW;Natural;Ninguno;Prensa 7-3;258;107;41,47;25%-50%;Importado;;;;
+T2;EST101M;EST;Natural;NR;Prensa 7-2;89;19;21,35;0%-25%;Importado;;;;
+T2;CO29150001;C-2;Natural;Ninguno;Prensa 7-1;171;18;10,53;0%-25%;Importado;;;;
+T2;C2908;C-2;Natural;Ninguno;Prensa 7-1;212;162;76,42;75%-100%;Importado;;;;
+T1;EST101M;EST;Natural;NR;Prensa 7-2;98;15;15,31;0%-25%;Nacional;;;;
+T2;ESP251-001A;ESP;Natural;Ninguno;Prensa 5;46;23;50,00;50%-75%;Importado;;;;
+T2;CO2876-0001;C-2;Natural;Ninguno;Prensa 9-2;275;136;49,45;25%-50%;Nacional;;;;
+T2;CO248-000AB;C-2;Natural;Ninguno;Prensa 9-1;70;36;51,43;50%-75%;Nacional;;;;
+T2;C2908;C-2;Natural;Ninguno;Prensa 7-1;212;92;43,40;25%-50%;Importado;;;;
+T1;C2908;C-2;Natural;Ninguno;Prensa 7-1;189;107;56,61;50%-75%;Nacional;;;;
+T2;C335002;C-2;Natural;Cu;Prensa 7-1;282;34;12,06;0%-25%;Importado;;;;
+T1;T-001;EST;Natural;NR;Prensa 9-1;16;6;37,50;25%-50%;Nacional;;;;
+T1;EST101M;EST;Natural;Cu;Prensa 7-2;97;80;82,47;75%-100%;Importado;;;;
+T2;C2927;C-2;Natural;Ninguno;Prensa 5;190;82;43,16;25%-50%;Nacional;;;;
+T1;EST101M;EST;Natural;NR;Prensa 7-2;212;111;52,36;50%-75%;Importado;;;;
+T1;ES 9023;ESS;Natural;Cu;Prensa 7-2;12;6;50,00;50%-75%;Importado;;;;
+T1;MGR3003A;MGR;Natural;Cu;Prensa 7-3;23;7;30,43;25%-50%;Importado;;;;
+T1;CO29940000;C-2;Natural;Ninguno;Prensa 5;210;36;17,14;0%-25%;Nacional;;;;
+T1;C2908;C-2;Natural;Ninguno;Prensa 7-1;243;135;55,56;50%-75%;Nacional;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
+;;;;;;;;;;;;;;
